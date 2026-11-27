@@ -6,7 +6,7 @@
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
+[![Live Demo](https://img.shields.io/badge/Live-Demo-orange?style=for-the-badge)](https://araf23.pythonanywhere.com/)
 ## Overview
 
 NSU Cafe is a full-stack cafeteria management web application developed using Django. It provides a digital platform for browsing food items, managing customer accounts, placing orders, and managing deliveries.
