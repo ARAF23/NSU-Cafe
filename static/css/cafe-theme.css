@@ -1,0 +1,98 @@
+/* NSU Cafe — shared white/orange design tokens. Loaded after original page styles. */
+:root {
+  --cafe-orange: #c2410c;
+  --cafe-orange-hover: #9a3412;
+  --cafe-ink: #29231f;
+  --cafe-muted: #74675f;
+  --cafe-paper: #fffaf6;
+  --cafe-white: #fff;
+  --cafe-tint: #fff1e7;
+  --cafe-line: #eaded5;
+  --cafe-shadow: 0 3px 14px rgba(63,40,25,.08);
+}
+body.cafe-store, body.cafe-landing, body.cafe-auth { background-color: var(--cafe-paper); color: var(--cafe-ink); }
+body a { color: var(--cafe-orange); }
+body a:hover { color: var(--cafe-orange-hover); }
+body :focus-visible { outline: 2px solid var(--cafe-orange); outline-offset: 3px; }
+body input[type=range], body input[type=checkbox], body input[type=radio] { accent-color: var(--cafe-orange); }
+.cafe-store .top-bar { background: var(--cafe-tint); color: var(--cafe-muted); }
+.cafe-store .nav, .cafe-store .nav .navbar { background: var(--cafe-white) !important; }
+.cafe-store .nav .navbar { border-bottom: 1px solid var(--cafe-line); }
+.cafe-store .nav .navbar-dark .nav-link, .cafe-store .nav .navbar-brand { color: var(--cafe-ink); text-shadow: none; }
+.cafe-store .nav .navbar-dark .nav-link:hover, .cafe-store .nav .navbar-dark .nav-link.active { color: var(--cafe-orange); text-shadow: none; }
+.cafe-store .navbar-dark .navbar-toggler { background: var(--cafe-orange); border-color: var(--cafe-orange); }
+.cafe-store .nav .dropdown-menu { background: white; border: 1px solid var(--cafe-line); box-shadow: var(--cafe-shadow); }
+.cafe-store .nav .dropdown-menu a.active, .cafe-store .nav .dropdown-menu a:active { color: var(--cafe-orange-hover); background: var(--cafe-tint); }
+.cafe-store .bottom-bar { background: white; border-bottom: 1px solid var(--cafe-line); }
+.cafe-store .bottom-bar .logo a img { border-color: var(--cafe-line); box-shadow: none; }
+.cafe-store .bottom-bar .search input[type=text], .cafe-store .product-view .product-search input { background: white; color: var(--cafe-ink); border: 1px solid var(--cafe-line); box-shadow: none; }
+.cafe-store .bottom-bar .search button, .cafe-store .product-view .product-search button { color: var(--cafe-orange); }
+.cafe-store .bottom-bar .search button:hover, .cafe-store .product-view .product-search button:hover { background: var(--cafe-tint); color: var(--cafe-orange-hover); }
+.cafe-store .btn, .cafe-store .price-filter { background: var(--cafe-orange); color: white; border: 1px solid var(--cafe-orange); box-shadow: none; }
+.cafe-store .btn:hover, .cafe-store .btn:active, .cafe-store .btn:focus, .cafe-store .price-filter:hover { background: var(--cafe-orange-hover); color: white; border-color: var(--cafe-orange-hover); }
+.cafe-store .bottom-bar .user .btn { background: white; color: var(--cafe-orange); }
+.cafe-store .bottom-bar .user .btn i, .cafe-store .bottom-bar .user .btn span { color: var(--cafe-orange); }
+.cafe-store .bottom-bar .user .btn:hover { background: var(--cafe-tint); }
+.cafe-store .form-control, .cafe-store .custom-select, .cafe-store .product-detail .product-content .quantity .zxy input { background: white; color: var(--cafe-ink); border-color: var(--cafe-line); }
+.cafe-store .form-control:focus, .cafe-store .custom-select:focus { border-color: var(--cafe-orange); box-shadow: 0 0 0 3px rgba(194,65,12,.12); }
+.cafe-store .product-item { background: white; border: 1px solid var(--cafe-line); border-radius: 8px; overflow: hidden; box-shadow: var(--cafe-shadow); }
+.cafe-store .product-item .product-title, .cafe-store .product-item .product-price, .cafe-store .product-item:hover .product-title, .cafe-store .product-item:hover .product-price { background: white; color: var(--cafe-ink); }
+.cafe-store .product-item .product-title a, .cafe-store .product-item .product-title p { color: var(--cafe-ink); }
+.cafe-store .product-item .product-title a:hover, .cafe-store .product-item .product-price h3 { color: var(--cafe-orange); }
+.cafe-store .product-item .product-title .ratting i, .cafe-store .product-item:hover .product-title .ratting i { color: var(--cafe-orange); }
+.cafe-store .product-item .product-price .pross, .cafe-store .product-item .product-price .pross span { color: var(--cafe-muted); }
+.cafe-store .product-item .product-price .btn { background: var(--cafe-orange); color: white; }
+.cafe-store .product-item .product-price .btn:hover { background: var(--cafe-orange-hover); color: white; }
+.cafe-store .product-view .product-view-top, .cafe-store .sidebar-widget, .cafe-store .product-detail .product-detail-top, .cafe-store .brand { background: white; border: 1px solid var(--cafe-line); box-shadow: var(--cafe-shadow); }
+.cafe-store .product-view .product-price-range .dropdown .dropdown-toggle { border-color: var(--cafe-line); color: var(--cafe-ink); }
+.cafe-store .product-view .product-price-range .dropdown .dropdown-toggle:hover { color: var(--cafe-orange); border-color: var(--cafe-orange); }
+.cafe-store .product-view .pagination .page-item .page-link, .cafe-store .product-detail .nav.nav-pills .nav-link { background: white; color: var(--cafe-orange); border-color: var(--cafe-line); }
+.cafe-store .product-view .pagination .page-item.active .page-link, .cafe-store .product-detail .nav.nav-pills .nav-link.active { background: var(--cafe-orange); color: white; border-color: var(--cafe-orange); }
+.cafe-store .cart-page .table input, .cafe-store .wishlist-page .table input, .cafe-store .product-detail .product-content .quantity .qty input { background: var(--cafe-tint); color: var(--cafe-ink); }
+.cafe-store .footer { background: var(--cafe-tint); color: var(--cafe-ink); border-top: 1px solid var(--cafe-line); }
+.cafe-store .footer .footer-widget ul li a, .cafe-store .footer .footer-widget .contact-info, .cafe-store .footer .payment-security h2, .cafe-store .footer .social a { color: var(--cafe-ink); }
+.cafe-store .footer .social a { border-color: var(--cafe-line); }
+.cafe-store .footer a:hover, .cafe-store .footer .footer-widget ul li a:hover { color: var(--cafe-orange); }
+/* Landing page: light navigation/content, dark photographic overlays and black loader. */
+.cafe-landing #preloader { background: #080808; }
+.cafe-landing #preloader:before { border-color: #303030; border-top-color: #f97316; border-bottom-color: #f97316; }
+.cafe-landing #header, .cafe-landing #header.header-scrolled { background: rgba(255,255,255,.97); border-color: var(--cafe-line); box-shadow: var(--cafe-shadow); }
+.cafe-landing #header .navbar a, .cafe-landing #header .logo a, .cafe-landing #header .mobile-nav-toggle { color: var(--cafe-ink); }
+.cafe-landing #header .navbar a:hover, .cafe-landing #header .navbar .active { color: var(--cafe-orange); }
+.cafe-landing #header .navbar-mobile .mobile-nav-toggle { color: white; }
+.cafe-landing .book-a-table-btn { color: var(--cafe-orange); border-color: var(--cafe-orange); box-shadow: none; }
+.cafe-landing .book-a-table-btn:hover { background: var(--cafe-orange); color: white; }
+.cafe-landing #hero h1, .cafe-landing #hero h2, .cafe-landing #hero .btn-menu, .cafe-landing #hero .btn-book, .cafe-landing .about { color: white; }
+.cafe-landing #hero h1 span { color: #ffab70; }
+.cafe-landing #hero .btn-menu, .cafe-landing #hero .btn-book { border-color: #ffab70; box-shadow: none; }
+.cafe-landing #hero .btn-menu:hover, .cafe-landing #hero .btn-book:hover { background: var(--cafe-orange); }
+.cafe-landing .section-title h2 { color: var(--cafe-muted); }
+.cafe-landing .section-title h2::after { background: var(--cafe-line); }
+.cafe-landing .why-us .box, .cafe-landing .testimonials .testimonial-item p { background: white; border: 1px solid var(--cafe-line); box-shadow: var(--cafe-shadow); }
+.cafe-landing .why-us .box h4, .cafe-landing .why-us .box p, .cafe-landing .menu #menu-flters li, .cafe-landing .specials .nav-link, .cafe-landing .specials .details h3, .cafe-landing .testimonials .testimonial-item h3 { color: var(--cafe-ink); }
+.cafe-landing .menu .menu-content a, .cafe-landing .menu .menu-content span { background: var(--cafe-paper); color: var(--cafe-orange); }
+.cafe-landing .menu.section-bg .menu-content a, .cafe-landing .menu.section-bg .menu-content span { background: var(--cafe-tint); }
+.cafe-landing .menu .menu-ingredients, .cafe-landing .specials .details p, .cafe-landing .testimonials .testimonial-item h4 { color: var(--cafe-muted); }
+.cafe-landing .why-us .box:hover { background: var(--cafe-tint); }
+.cafe-landing .why-us .box:hover span, .cafe-landing .why-us .box:hover h4, .cafe-landing .why-us .box:hover p { color: var(--cafe-ink); }
+.cafe-landing .specials .nav-link.active { color: white; background: var(--cafe-orange); }
+.cafe-landing #footer, .cafe-landing #footer .footer-top { background: var(--cafe-tint); color: var(--cafe-ink); border-color: var(--cafe-line); }
+.cafe-landing #footer .footer-top h4, .cafe-landing #footer .footer-top .footer-info p, .cafe-landing #footer .footer-top .footer-links ul a, .cafe-landing #footer .credits { color: var(--cafe-ink); }
+.cafe-landing #footer .footer-top .social-links a { background: var(--cafe-orange); color: white; }
+.cafe-landing .book-a-table .php-email-form input, .cafe-landing .book-a-table .php-email-form textarea { background: white; color: var(--cafe-ink); border-color: var(--cafe-line); }
+/* Account screens are disabled in the public demo; style retained for local use. */
+.cafe-auth { background-image: none !important; }
+.cafe-auth .background .shape { background: linear-gradient(135deg,#fed7aa,#fb923c); }
+.cafe-auth form { background: white; color: var(--cafe-ink); border-color: var(--cafe-line); box-shadow: var(--cafe-shadow); }
+.cafe-auth form * { color: var(--cafe-ink); }
+.cafe-auth form input { background: var(--cafe-paper); border: 1px solid var(--cafe-line); color: var(--cafe-ink); }
+.cafe-auth form input::placeholder { color: var(--cafe-muted); }
+.cafe-auth form button, .cafe-auth form .btn { background: var(--cafe-orange); color: white; }
+.cafe-auth form a { color: var(--cafe-orange); }
+.cafe-landing #header .logo { text-shadow: none; }
+.cafe-landing .back-to-top i { color: var(--cafe-orange); }
+.cafe-landing .back-to-top:hover i { color: white; }
+.cafe-store .cart-page .cart-summary .cart-content, .cafe-store .checkout .checkout-payment .payment-methods { background: var(--cafe-tint); }
+.cafe-store .cart-page .cart-summary .cart-btn button:hover, .cafe-store .checkout .checkout-payment .checkout-btn button:hover, .cafe-store .newsletter .form button:hover { background: var(--cafe-orange-hover); color: white; }
+.cafe-store .product-item .product-image .product-action a { background: var(--cafe-orange); color: white; }
+.cafe-store .product-item .product-image .product-action a:hover { background: white; color: var(--cafe-orange); }

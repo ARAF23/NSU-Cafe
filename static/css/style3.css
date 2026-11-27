@@ -1,0 +1,11 @@
+
+.product-item .popular-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #c2410c;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}

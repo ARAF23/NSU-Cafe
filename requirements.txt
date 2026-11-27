@@ -1,0 +1,7 @@
+Django>=5.2,<5.3
+django-jazzmin
+django-taggit
+django-ckeditor
+django-paypal
+Pillow
+shortuuid
